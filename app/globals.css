@@ -3,20 +3,20 @@
 @tailwind utilities;
 
 :root {
-  --bg: #F6F7F9;
-  --card: #FFFFFF;
-  --text: #0F1115;
-  --accent: #EAB308;
-  --accent-hover: #CE9E07;
-  --focus: #EAB308;
-  --search-bg: #EAB308;
-  --search-hover: #CE9E07;
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #0f1115;
+  --accent: #eab308;
+  --accent-hover: #ce9e07;
+  --focus: #eab308;
+  --search-bg: #eab308;
+  --search-hover: #ce9e07;
   --search-text: #111111;
   --accent-text: #111111;
-  --accent-ink: #7A5D04;
-  --discount: #F91155;
-  --muted: #6B7280;
-  --line: #E5E7EB;
+  --accent-ink: #7a5d04;
+  --discount: #f91155;
+  --muted: #6b7280;
+  --line: #e5e7eb;
 }
 
 html {
@@ -37,5 +37,5 @@ body {
 }
 
 input::placeholder {
-  color: #9AA1AD;
+  color: #9aa1ad;
 }
