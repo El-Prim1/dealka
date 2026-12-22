@@ -4,7 +4,6 @@ import { useMemo } from "react";
 import { Mail } from "lucide-react";
 import { useApp } from "@/components/Providers";
 import { ProductGrid } from "@/components/ProductGrid";
-import { localizeProduct } from "@/lib/data";
 import { T } from "@/lib/i18n";
 
 export default function FavoritesPage() {
@@ -12,11 +11,8 @@ export default function FavoritesPage() {
   const t = T[lang];
 
   const products = useMemo(
-    () =>
-      Object.values(favorites)
-        .sort((a, b) => b.addedAt - a.addedAt)
-        .map((entry) => localizeProduct(entry.product, lang)),
-    [favorites, lang],
+    () => Object.values(favorites).sort((a, b) => b.addedAt - a.addedAt).map((entry) => entry.product),
+    [favorites],
   );
 
   return (

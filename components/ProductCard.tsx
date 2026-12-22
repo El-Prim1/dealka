@@ -5,7 +5,7 @@ import { Heart, ImageOff, Truck } from "lucide-react";
 import { useApp } from "./Providers";
 import { T } from "@/lib/i18n";
 import { discountPercent, formatPrice, formatRating, formatReviews } from "@/lib/format";
-import { STORE_DOT } from "@/lib/data";
+import { storeColor } from "@/lib/data";
 import type { Product } from "@/lib/types";
 
 interface ProductCardProps {
@@ -21,25 +21,24 @@ export function ProductCard({ product: p, onPreview }: ProductCardProps) {
 
   return (
     <article className="flex flex-col rounded-2xl bg-[var(--card)] p-3 shadow-[0_1px_4px_rgba(15,17,21,0.05)] ring-1 ring-black/[0.03] transition hover:shadow-[0_8px_28px_rgba(15,17,21,0.10)]">
-      <div
-        className={`relative flex aspect-[3/4] items-center justify-center overflow-hidden rounded-xl ${
-          p.noPhoto ? "bg-[#ECEEF1]" : p.gradient
-        }`}
-      >
+      <div className="relative flex aspect-[3/4] items-center justify-center overflow-hidden rounded-xl bg-[#ECEEF1]">
         <button
           type="button"
           onClick={() => onPreview(p)}
           aria-label={p.title}
           className="flex h-full w-full items-center justify-center"
         >
-          {p.noPhoto ? (
+          {p.image ? (
+            <img
+              src={p.image}
+              alt={p.title}
+              loading="lazy"
+              className="h-full w-full object-cover"
+            />
+          ) : (
             <span className="flex flex-col items-center gap-2 text-[#9AA1AD]">
               <ImageOff className="h-9 w-9" aria-hidden />
               <span className="text-xs font-medium">{t.noPhoto}</span>
-            </span>
-          ) : (
-            <span className="text-[64px] leading-none drop-shadow-sm sm:text-[72px]" aria-hidden>
-              {p.emoji}
             </span>
           )}
         </button>
@@ -53,7 +52,7 @@ export function ProductCard({ product: p, onPreview }: ProductCardProps) {
         <span className="pointer-events-none absolute bottom-2 left-2 flex items-center gap-1.5 rounded-full bg-white/90 px-2 py-0.5 text-[11px] font-semibold text-[var(--text)] backdrop-blur">
           <span
             className="h-1.5 w-1.5 rounded-full"
-            style={{ background: STORE_DOT[p.store] }}
+            style={{ background: storeColor(p.store) }}
             aria-hidden
           />
           {p.store}

@@ -1,26 +1,42 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { SearchBar } from "@/components/SearchBar";
 import { ProductGrid } from "@/components/ProductGrid";
 import { useApp } from "@/components/Providers";
-import { buildProducts, detectCategory, PAGE_SIZE } from "@/lib/data";
+import { PAGE_SIZE } from "@/lib/data";
 import { T } from "@/lib/i18n";
+import type { Product } from "@/lib/types";
 
 export function SearchView() {
   const searchParams = useSearchParams();
   const query = searchParams.get("q") ?? "";
-  const { lang } = useApp();
+  const { lang, currency } = useApp();
   const t = T[lang];
 
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
-  const category = detectCategory(query);
-  const products = useMemo(() => buildProducts(category, lang), [category, lang]);
+  const [products, setProducts] = useState<Product[]>([]);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
-  }, [query, category]);
+    setLoading(true);
+    const controller = new AbortController();
+    const params = new URLSearchParams({ q: query, lang, currency });
+    fetch(`/api/search?${params.toString()}`, { signal: controller.signal })
+      .then((response) => (response.ok ? response.json() : { products: [] }))
+      .then((data: { products?: Product[] }) => {
+        setProducts(Array.isArray(data.products) ? data.products : []);
+        setLoading(false);
+      })
+      .catch((error: unknown) => {
+        if (error instanceof DOMException && error.name === "AbortError") return;
+        setProducts([]);
+        setLoading(false);
+      });
+    return () => controller.abort();
+  }, [query, lang, currency]);
 
   const shown = products.slice(0, visibleCount);
   const hasMore = visibleCount < products.length;
@@ -30,9 +46,16 @@ export function SearchView() {
       <h1 className="sr-only">{t.results}</h1>
       <SearchBar query={query} />
 
-      <div className="mt-8">
-        <ProductGrid products={shown} />
-      </div>
+      {!loading && products.length === 0 ? (
+        <div className="mx-auto mt-16 max-w-md rounded-2xl bg-white p-8 text-center shadow-[0_1px_4px_rgba(15,17,21,0.05)] ring-1 ring-black/[0.03]">
+          <p className="text-base font-semibold text-[var(--text)]">{t.noResults}</p>
+          <p className="mt-2 text-sm text-[var(--muted)]">{t.noResultsHint}</p>
+        </div>
+      ) : (
+        <div className="mt-8">
+          <ProductGrid products={shown} />
+        </div>
+      )}
 
       {shown.length > 0 && (
         <div className="mt-10 text-center">

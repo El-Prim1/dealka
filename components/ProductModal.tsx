@@ -6,7 +6,7 @@ import { Heart, ImageOff, Truck, X } from "lucide-react";
 import { useApp } from "./Providers";
 import { T } from "@/lib/i18n";
 import { discountPercent, formatPrice, formatRating, formatReviews } from "@/lib/format";
-import { STORE_DOT } from "@/lib/data";
+import { storeColor } from "@/lib/data";
 import type { Product } from "@/lib/types";
 
 interface ProductModalProps {
@@ -46,25 +46,19 @@ export function ProductModal({ product, onClose }: ProductModalProps) {
           className="w-full max-w-sm rounded-2xl bg-white p-5 shadow-2xl"
           onClick={(event) => event.stopPropagation()}
         >
-          <div
-            className={`relative flex aspect-[3/4] items-center justify-center overflow-hidden rounded-xl ${
-              product.noPhoto ? "bg-[#ECEEF1]" : product.gradient
-            }`}
-          >
-            {product.noPhoto ? (
+          <div className="relative flex aspect-[3/4] items-center justify-center overflow-hidden rounded-xl bg-[#ECEEF1]">
+            {product.image ? (
+              <img src={product.image} alt={product.title} className="h-full w-full object-cover" />
+            ) : (
               <div className="flex flex-col items-center gap-2 text-[#9AA1AD]">
                 <ImageOff className="h-10 w-10" aria-hidden />
                 <span className="text-sm font-medium">{t.noPhoto}</span>
               </div>
-            ) : (
-              <span className="text-[96px] leading-none" aria-hidden>
-                {product.emoji}
-              </span>
             )}
             <span className="absolute bottom-3 left-3 flex items-center gap-1.5 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold text-[var(--text)]">
               <span
                 className="h-1.5 w-1.5 rounded-full"
-                style={{ background: STORE_DOT[product.store] }}
+                style={{ background: storeColor(product.store) }}
                 aria-hidden
               />
               {product.store}

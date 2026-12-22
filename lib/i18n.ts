@@ -31,6 +31,8 @@ interface Translations {
   descriptionTitle: string;
   productNotFound: string;
   backHome: string;
+  noResults: string;
+  noResultsHint: string;
 }
 
 export const T: Record<Lang, Translations> = {
@@ -70,6 +72,8 @@ export const T: Record<Lang, Translations> = {
     descriptionTitle: "Описание",
     productNotFound: "Товар не найден",
     backHome: "На главную",
+    noResults: "По этому запросу ничего не нашлось",
+    noResultsHint: "Попробуй изменить запрос или бюджет.",
   },
   EN: {
     results: "Results",
@@ -107,5 +111,7 @@ export const T: Record<Lang, Translations> = {
     descriptionTitle: "Description",
     productNotFound: "Product not found",
     backHome: "Go home",
+    noResults: "Nothing found for this query",
+    noResultsHint: "Try changing the query or the budget.",
   },
 };

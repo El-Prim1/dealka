@@ -27,3 +27,6 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# local search logs (used when Supabase env vars are not set)
+data/search_logs.jsonl
