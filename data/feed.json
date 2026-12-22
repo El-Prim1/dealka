@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "products": [
+    {
+      "id": "tube-29-auto-kaspi-500",
+      "title": "Камера для велосипедной шины 29\", автомобильный ниппель",
+      "brand": "Vee Rubber",
+      "seller": "VeloShop",
+      "store": "Kaspi",
+      "price": 500,
+      "oldPrice": 900,
+      "rating": 4.5,
+      "reviews": 24,
+      "url": "https://kaspi.kz/shop/p/kamera-velosipednaya-29-av-1001/",
+      "image": "/feed/tube.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Диаметр", "value": "29 дюймов" },
+        { "name": "Тип ниппеля", "value": "автомобильный (AV)" },
+        { "name": "Вес", "value": "190 г" }
+      ],
+      "description": "Камера для велосипедной шины диаметром 29 дюймов с автомобильным ниппелем. Подходит для горных и городских велосипедов.",
+      "partner": false
+    },
+    {
+      "id": "tube-29-auto-wb-650-partner",
+      "title": "Камера для велосипедной шины 29\", автомобильный ниппель",
+      "brand": "Vee Rubber",
+      "seller": "VeloMarket",
+      "store": "Wildberries",
+      "price": 650,
+      "rating": 4.2,
+      "reviews": 15,
+      "url": "https://www.wildberries.ru/catalog/1002/detail.aspx",
+      "image": "/feed/tube.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Диаметр", "value": "29 дюймов" },
+        { "name": "Тип ниппеля", "value": "автомобильный (AV)" }
+      ],
+      "description": "Камера 29 дюймов с автомобильным ниппелем.",
+      "partner": true
+    },
+    {
+      "id": "tube-29-auto-wb-650",
+      "title": "Камера для велосипедной шины 29\", автомобильный ниппель",
+      "brand": "Vee Rubber",
+      "seller": "Velomir",
+      "store": "Wildberries",
+      "price": 650,
+      "rating": 4.4,
+      "reviews": 8,
+      "url": "https://www.wildberries.ru/catalog/1003/detail.aspx",
+      "image": "/feed/tube.png",
+      "delivery": "послезавтра",
+      "specs": [
+        { "name": "Диаметр", "value": "29 дюймов" },
+        { "name": "Тип ниппеля", "value": "автомобильный (AV)" }
+      ],
+      "description": "Камера для велосипедной шины 29 дюймов, автомобильный ниппель.",
+      "partner": false
+    },
+    {
+      "id": "tube-29-auto-ozon-790",
+      "title": "Камера для велосипедной шины 29\", автомобильный ниппель",
+      "brand": "Vee Rubber",
+      "seller": "BikeHub",
+      "store": "Ozon",
+      "price": 790,
+      "oldPrice": 1100,
+      "rating": 4.8,
+      "reviews": 260,
+      "url": "https://www.ozon.ru/product/kamera-velosipednaya-29-av-1004/",
+      "image": "/feed/tube.png",
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Диаметр", "value": "29 дюймов" },
+        { "name": "Тип ниппеля", "value": "автомобильный (AV)" },
+        { "name": "Вес", "value": "185 г" }
+      ],
+      "description": "Камера для велосипедной шины 29 дюймов с автомобильным ниппелем. Усиленная резина.",
+      "partner": false
+    },
+    {
+      "id": "tube-29-auto-wb-420-low",
+      "title": "Камера для велосипедной шины 29\", автомобильный ниппель",
+      "brand": "Stels",
+      "seller": "CheapBike",
+      "store": "Wildberries",
+      "price": 420,
+      "rating": 3.7,
+      "reviews": 40,
+      "url": "https://www.wildberries.ru/catalog/1005/detail.aspx",
+      "image": null,
+      "delivery": "через 3 дня",
+      "specs": [
+        { "name": "Диаметр", "value": "29 дюймов" },
+        { "name": "Тип ниппеля", "value": "автомобильный (AV)" }
+      ],
+      "description": "Камера 29 дюймов с автомобильным ниппелем.",
+      "partner": false
+    },
+    {
+      "id": "tube-29-presta-450",
+      "title": "Камера для велосипедной шины 29\", ниппель Presta (велосипедный)",
+      "brand": "Vee Rubber",
+      "seller": "VeloShop",
+      "store": "Kaspi",
+      "price": 450,
+      "rating": 4.6,
+      "reviews": 57,
+      "url": "https://kaspi.kz/shop/p/kamera-velosipednaya-29-presta-1006/",
+      "image": "/feed/tube.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Диаметр", "value": "29 дюймов" },
+        { "name": "Тип ниппеля", "value": "Presta (велосипедный)" }
+      ],
+      "description": "Камера для велосипедной шины 29 дюймов, велосипедный ниппель Presta.",
+      "partner": false
+    },
+    {
+      "id": "tube-26-auto-400",
+      "title": "Камера для велосипедной шины 26\", автомобильный ниппель",
+      "brand": "Vee Rubber",
+      "seller": "VeloShop",
+      "store": "Ozon",
+      "price": 400,
+      "rating": 4.6,
+      "reviews": 33,
+      "url": "https://www.ozon.ru/product/kamera-velosipednaya-26-av-1007/",
+      "image": "/feed/tube.png",
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Диаметр", "value": "26 дюймов" },
+        { "name": "Тип ниппеля", "value": "автомобильный (AV)" }
+      ],
+      "description": "Камера для велосипедной шины 26 дюймов, автомобильный ниппель.",
+      "partner": false
+    },
+
+    {
+      "id": "humid-top-ozon-18990",
+      "title": "Увлажнитель воздуха ультразвуковой, 4 л, тихий, долив сверху, для спальни",
+      "brand": "Ballu",
+      "seller": "AquaStore",
+      "store": "Ozon",
+      "price": 18990,
+      "oldPrice": 24990,
+      "rating": 4.3,
+      "reviews": 48,
+      "url": "https://www.ozon.ru/product/uvlazhnitel-4l-tihiy-2001/",
+      "image": "/feed/humidifier.png",
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Объём бака", "value": "4 л" },
+        { "name": "Долив", "value": "сверху" },
+        { "name": "Уровень шума", "value": "до 28 дБ" },
+        { "name": "Для спальни", "value": "да" }
+      ],
+      "description": "Тихий ультразвуковой увлажнитель для спальни. Долив сверху, ночной режим, автоотключение при пустом баке.",
+      "partner": false
+    },
+    {
+      "id": "humid-top-kaspi-21990",
+      "title": "Увлажнитель воздуха ультразвуковой, 4 л, тихий, долив сверху, для спальни",
+      "brand": "Xiaomi",
+      "seller": "HomeTech",
+      "store": "Kaspi",
+      "price": 21990,
+      "oldPrice": 27990,
+      "rating": 4.7,
+      "reviews": 320,
+      "url": "https://kaspi.kz/shop/p/uvlazhnitel-4l-tihiy-2002/",
+      "image": "/feed/humidifier.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Объём бака", "value": "4 л" },
+        { "name": "Долив", "value": "сверху" },
+        { "name": "Уровень шума", "value": "до 28 дБ" },
+        { "name": "Для спальни", "value": "да" }
+      ],
+      "description": "Тихий ультразвуковой увлажнитель для спальни. Долив сверху, ночной режим, автоотключение.",
+      "partner": false
+    },
+    {
+      "id": "humid-top-wb-23500",
+      "title": "Увлажнитель воздуха ультразвуковой, 4 л, тихий, долив сверху, для спальни",
+      "brand": "Polaris",
+      "seller": "ClimateShop",
+      "store": "Wildberries",
+      "price": 23500,
+      "rating": 3.8,
+      "reviews": 12,
+      "url": "https://www.wildberries.ru/catalog/2003/detail.aspx",
+      "image": "/feed/humidifier.png",
+      "delivery": "послезавтра",
+      "specs": [
+        { "name": "Объём бака", "value": "4 л" },
+        { "name": "Долив", "value": "сверху" },
+        { "name": "Уровень шума", "value": "до 30 дБ" }
+      ],
+      "description": "Ультразвуковой увлажнитель для спальни: тихий, долив сверху. Рейтинг ниже 4.0, поэтому во втором эшелоне.",
+      "partner": false
+    },
+    {
+      "id": "humid-top-kaspi-26500",
+      "title": "Увлажнитель воздуха ультразвуковой, 4 л, тихий, долив сверху, для спальни",
+      "brand": "Xiaomi",
+      "seller": "TechnoDom",
+      "store": "Kaspi",
+      "price": 26500,
+      "rating": 4.5,
+      "reviews": 7,
+      "url": "https://kaspi.kz/shop/p/uvlazhnitel-4l-tihiy-2004/",
+      "image": "/feed/humidifier.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Объём бака", "value": "4 л" },
+        { "name": "Долив", "value": "сверху" },
+        { "name": "Уровень шума", "value": "до 26 дБ" }
+      ],
+      "description": "Тихий увлажнитель для спальни с доливом сверху. Цена выше бюджета, но в пределах +10%.",
+      "partner": false
+    },
+    {
+      "id": "humid-top-ozon-29990",
+      "title": "Увлажнитель воздуха ультразвуковой, 4 л, тихий, долив сверху, для спальни",
+      "brand": "Xiaomi",
+      "seller": "AquaStore",
+      "store": "Ozon",
+      "price": 29990,
+      "rating": 4.8,
+      "reviews": 500,
+      "url": "https://www.ozon.ru/product/uvlazhnitel-4l-tihiy-2005/",
+      "image": "/feed/humidifier.png",
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Объём бака", "value": "4 л" },
+        { "name": "Долив", "value": "сверху" },
+        { "name": "Уровень шума", "value": "до 24 дБ" }
+      ],
+      "description": "Тихий увлажнитель для спальни с доливом сверху. Цена выше бюджета +10% и отсекается.",
+      "partner": false
+    },
+    {
+      "id": "humid-bottom-kaspi-15990",
+      "title": "Увлажнитель воздуха ультразвуковой, 4 л, тихий, долив снизу, для спальни",
+      "brand": "Ballu",
+      "seller": "HomeTech",
+      "store": "Kaspi",
+      "price": 15990,
+      "rating": 4.6,
+      "reviews": 90,
+      "url": "https://kaspi.kz/shop/p/uvlazhnitel-4l-tihiy-2006/",
+      "image": "/feed/humidifier.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Объём бака", "value": "4 л" },
+        { "name": "Долив", "value": "снизу" },
+        { "name": "Уровень шума", "value": "до 28 дБ" }
+      ],
+      "description": "Тихий ультразвуковой увлажнитель для спальни, бак 4 литра, нижний долив воды.",
+      "partner": false
+    },
+    {
+      "id": "humid-noisy-ozon-14000",
+      "title": "Увлажнитель воздуха ультразвуковой, 4 л, долив сверху, для спальни",
+      "brand": "Vitek",
+      "seller": "AquaStore",
+      "store": "Ozon",
+      "price": 14000,
+      "rating": 4.5,
+      "reviews": 65,
+      "url": "https://www.ozon.ru/product/uvlazhnitel-4l-2007/",
+      "image": "/feed/humidifier.png",
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Объём бака", "value": "4 л" },
+        { "name": "Долив", "value": "сверху" },
+        { "name": "Уровень шума", "value": "45 дБ" }
+      ],
+      "description": "Увлажнитель с верхним доливом воды для спальни. Уровень шума 45 дБ, есть подсветка бака.",
+      "partner": false
+    },
+
+    {
+      "id": "laptop-ozon-389990",
+      "title": "Ноутбук 15,6\", Intel Core i5, 16 ГБ ОЗУ, SSD 512 ГБ",
+      "brand": "Lenovo",
+      "seller": "TechnoStore",
+      "store": "Ozon",
+      "price": 389990,
+      "oldPrice": 449990,
+      "rating": 4.5,
+      "reviews": 120,
+      "url": "https://www.ozon.ru/product/noutbuk-15-6-i5-16-512-3001/",
+      "image": "/feed/laptop.png",
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Экран", "value": "15,6\"" },
+        { "name": "Процессор", "value": "Intel Core i5" },
+        { "name": "Оперативная память", "value": "16 ГБ" },
+        { "name": "Накопитель", "value": "SSD 512 ГБ" }
+      ],
+      "description": "Ноутбук для учёбы и работы. Металлический корпус, подсветка клавиатуры, быстрая зарядка USB-C.",
+      "partner": false
+    },
+    {
+      "id": "laptop-kaspi-429990",
+      "title": "Ноутбук 15,6\", Intel Core i5, 16 ГБ ОЗУ, SSD 512 ГБ",
+      "brand": "ASUS",
+      "seller": "Kaspi Techno",
+      "store": "Kaspi",
+      "price": 429990,
+      "rating": 4.2,
+      "reviews": 80,
+      "url": "https://kaspi.kz/shop/p/noutbuk-15-6-i5-16-512-3002/",
+      "image": "/feed/laptop.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Экран", "value": "15,6\"" },
+        { "name": "Процессор", "value": "Intel Core i5" },
+        { "name": "Оперативная память", "value": "16 ГБ" },
+        { "name": "Накопитель", "value": "SSD 512 ГБ" }
+      ],
+      "description": "Ноутбук для учёбы и работы с экраном 15,6 дюйма.",
+      "partner": false
+    },
+    {
+      "id": "laptop-wb-449990",
+      "title": "Ноутбук 15,6\", Intel Core i5, 16 ГБ ОЗУ, SSD 512 ГБ",
+      "brand": "Acer",
+      "seller": "LaptopShop",
+      "store": "Wildberries",
+      "price": 449990,
+      "rating": 3.9,
+      "reviews": 40,
+      "url": "https://www.wildberries.ru/catalog/3003/detail.aspx",
+      "image": "/feed/laptop.png",
+      "delivery": "послезавтра",
+      "specs": [
+        { "name": "Экран", "value": "15,6\"" },
+        { "name": "Процессор", "value": "Intel Core i5" },
+        { "name": "Оперативная память", "value": "16 ГБ" },
+        { "name": "Накопитель", "value": "SSD 512 ГБ" }
+      ],
+      "description": "Ноутбук 15,6 дюйма, рейтинг ниже 4.0.",
+      "partner": false
+    },
+    {
+      "id": "laptop-kaspi-469990",
+      "title": "Ноутбук 15,6\", Intel Core i5, 16 ГБ ОЗУ, SSD 512 ГБ",
+      "brand": "HP",
+      "seller": "TechnoDom",
+      "store": "Kaspi",
+      "price": 469990,
+      "rating": 4.8,
+      "reviews": 200,
+      "url": "https://kaspi.kz/shop/p/noutbuk-15-6-i5-16-512-3004/",
+      "image": "/feed/laptop.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Экран", "value": "15,6\"" },
+        { "name": "Процессор", "value": "Intel Core i5" },
+        { "name": "Оперативная память", "value": "16 ГБ" },
+        { "name": "Накопитель", "value": "SSD 512 ГБ" }
+      ],
+      "description": "Ноутбук 15,6 дюйма. Цена выше бюджета, но в пределах +10%.",
+      "partner": false
+    },
+    {
+      "id": "laptop-ozon-520000",
+      "title": "Ноутбук 15,6\", Intel Core i5, 16 ГБ ОЗУ, SSD 512 ГБ",
+      "brand": "Huawei",
+      "seller": "TechnoStore",
+      "store": "Ozon",
+      "price": 520000,
+      "rating": 4.9,
+      "reviews": 310,
+      "url": "https://www.ozon.ru/product/noutbuk-15-6-i5-16-512-3005/",
+      "image": "/feed/laptop.png",
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Экран", "value": "15,6\"" },
+        { "name": "Процессор", "value": "Intel Core i5" },
+        { "name": "Оперативная память", "value": "16 ГБ" },
+        { "name": "Накопитель", "value": "SSD 512 ГБ" }
+      ],
+      "description": "Ноутбук 15,6 дюйма. Цена выше бюджета +10% и отсекается.",
+      "partner": false
+    },
+    {
+      "id": "tablet-ozon-129990",
+      "title": "Планшет 11\", 128 ГБ, Wi-Fi",
+      "brand": "Samsung",
+      "seller": "TechnoStore",
+      "store": "Ozon",
+      "price": 129990,
+      "rating": 4.7,
+      "reviews": 90,
+      "url": "https://www.ozon.ru/product/planshet-11-128-3006/",
+      "image": null,
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Экран", "value": "11\"" },
+        { "name": "Накопитель", "value": "128 ГБ" }
+      ],
+      "description": "Планшет для фильмов, чтения и работы, лёгкий корпус.",
+      "partner": false
+    },
+
+    {
+      "id": "sneakers-wb-22990",
+      "title": "Кроссовки для бега с амортизацией, лёгкая сетка, унисекс",
+      "brand": "Joss",
+      "seller": "SportShop",
+      "store": "Wildberries",
+      "price": 22990,
+      "rating": 4.1,
+      "reviews": 9,
+      "url": "https://www.wildberries.ru/catalog/4001/detail.aspx",
+      "image": "/feed/sneakers.png",
+      "delivery": "послезавтра",
+      "specs": [
+        { "name": "Назначение", "value": "бег и зал" },
+        { "name": "Материал верха", "value": "сетка" },
+        { "name": "Размеры", "value": "40–46" }
+      ],
+      "description": "Беговые кроссовки с мягкой амортизацией и дышащей сеткой.",
+      "partner": false
+    },
+    {
+      "id": "sneakers-kaspi-24990",
+      "title": "Кроссовки для бега с амортизацией, лёгкая сетка, унисекс",
+      "brand": "Demix",
+      "seller": "SportShop",
+      "store": "Kaspi",
+      "price": 24990,
+      "oldPrice": 32990,
+      "rating": 4.5,
+      "reviews": 140,
+      "url": "https://kaspi.kz/shop/p/krossovki-dlya-bega-4002/",
+      "image": "/feed/sneakers.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Назначение", "value": "бег и зал" },
+        { "name": "Материал верха", "value": "сетка" },
+        { "name": "Размеры", "value": "40–46" }
+      ],
+      "description": "Беговые кроссовки для ежедневных тренировок: лёгкая сетка, мягкая подошва EVA.",
+      "partner": false
+    },
+    {
+      "id": "sneakers-ozon-27990",
+      "title": "Кроссовки для бега с амортизацией, лёгкая сетка, унисекс",
+      "brand": "RunUp",
+      "seller": "FitStore",
+      "store": "Ozon",
+      "price": 27990,
+      "rating": 4.2,
+      "reviews": 60,
+      "url": "https://www.ozon.ru/product/krossovki-dlya-bega-4003/",
+      "image": "/feed/sneakers.png",
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Назначение", "value": "бег и зал" },
+        { "name": "Материал верха", "value": "сетка" },
+        { "name": "Размеры", "value": "40–46" }
+      ],
+      "description": "Кроссовки для бега по асфальту, дышащий верх.",
+      "partner": false
+    },
+    {
+      "id": "sneakers-gym-kaspi-19990",
+      "title": "Кроссовки для зала и тренировок, дышащий верх",
+      "brand": "Demix",
+      "seller": "SportShop",
+      "store": "Kaspi",
+      "price": 19990,
+      "rating": 4.6,
+      "reviews": 80,
+      "url": "https://kaspi.kz/shop/p/krossovki-dlya-zala-4004/",
+      "image": "/feed/sneakers.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Назначение", "value": "зал" },
+        { "name": "Материал верха", "value": "сетка" }
+      ],
+      "description": "Кроссовки для зала и тренировок, с плотной подошвой.",
+      "partner": false
+    },
+
+    {
+      "id": "robot-wb-44990",
+      "title": "Робот-пылесос с контейнером 600 мл для шерсти животных",
+      "brand": "Kitfort",
+      "seller": "HomeTech",
+      "store": "Wildberries",
+      "price": 44990,
+      "rating": 4.1,
+      "reviews": 30,
+      "url": "https://www.wildberries.ru/catalog/5001/detail.aspx",
+      "image": "/feed/robot.png",
+      "delivery": "послезавтра",
+      "specs": [
+        { "name": "Тип уборки", "value": "сухая и влажная" },
+        { "name": "Ёмкость контейнера", "value": "600 мл" }
+      ],
+      "description": "Робот-пылесос с большим контейнером для шерсти животных и питомцев.",
+      "partner": false
+    },
+    {
+      "id": "robot-kaspi-54990",
+      "title": "Робот-пылесос с турбощёткой против шерсти животных, для дома с котом",
+      "brand": "Xiaomi",
+      "seller": "HomeTech",
+      "store": "Kaspi",
+      "price": 54990,
+      "oldPrice": 69990,
+      "rating": 4.6,
+      "reviews": 310,
+      "url": "https://kaspi.kz/shop/p/robot-pylesos-dlya-kota-5002/",
+      "image": "/feed/robot.png",
+      "delivery": "завтра",
+      "specs": [
+        { "name": "Тип уборки", "value": "сухая и влажная" },
+        { "name": "Мощность всасывания", "value": "4000 Па" },
+        { "name": "Ёмкость контейнера", "value": "600 мл" }
+      ],
+      "description": "Робот-пылесос с турбощёткой, не путается в шерсти. Для дома с котом или собакой.",
+      "partner": false
+    },
+    {
+      "id": "robot-ozon-69990",
+      "title": "Робот-пылесос с влажной уборкой, лидар, не путается в шерсти, для дома с кошкой",
+      "brand": "Roborock",
+      "seller": "CleanTech",
+      "store": "Ozon",
+      "price": 69990,
+      "rating": 4.4,
+      "reviews": 150,
+      "url": "https://www.ozon.ru/product/robot-pylesos-dlya-koshki-5003/",
+      "image": "/feed/robot.png",
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Тип уборки", "value": "сухая и влажная" },
+        { "name": "Мощность всасывания", "value": "5000 Па" },
+        { "name": "Управление", "value": "с телефона" }
+      ],
+      "description": "Робот-пылесос с лидаром и влажной уборкой. Строит карту комнат, не путается в шерсти животных.",
+      "partner": false
+    },
+    {
+      "id": "robot-nocat-ozon-39990",
+      "title": "Робот-пылесос с лидаром, влажная уборка, 4000 Па, управление с телефона",
+      "brand": "Haier",
+      "seller": "TechnoStore",
+      "store": "Ozon",
+      "price": 39990,
+      "rating": 4.7,
+      "reviews": 220,
+      "url": "https://www.ozon.ru/product/robot-pylesos-lidar-5004/",
+      "image": "/feed/robot.png",
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Тип уборки", "value": "сухая и влажная" },
+        { "name": "Мощность всасывания", "value": "4000 Па" }
+      ],
+      "description": "Робот-пылесос с лидаром и влажной уборкой. Подходит для сухой и влажной уборки квартиры.",
+      "partner": false
+    },
+    {
+      "id": "vacuum-car-ozon-12990",
+      "title": "Пылесос автомобильный, 12 В, компактный",
+      "brand": "Carku",
+      "seller": "AutoShop",
+      "store": "Ozon",
+      "price": 12990,
+      "rating": 4.3,
+      "reviews": 75,
+      "url": "https://www.ozon.ru/product/pylesos-avtomobilnyy-5005/",
+      "image": null,
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Питание", "value": "12 В" }
+      ],
+      "description": "Автомобильный пылесос для салона машины.",
+      "partner": false
+    },
+    {
+      "id": "heater-ozon-8990",
+      "title": "Обогреватель масляный для дома и спальни, 1500 Вт",
+      "brand": "Vitek",
+      "seller": "ClimateShop",
+      "store": "Ozon",
+      "price": 8990,
+      "rating": 4.2,
+      "reviews": 45,
+      "url": "https://www.ozon.ru/product/obogrevatel-1500-6001/",
+      "image": null,
+      "delivery": "через 2 дня",
+      "specs": [
+        { "name": "Мощность", "value": "1500 Вт" }
+      ],
+      "description": "Масляный обогреватель для дома и спальни.",
+      "partner": false
+    }
+  ]
+}

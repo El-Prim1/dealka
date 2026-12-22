@@ -1,0 +1,585 @@
+[
+  {
+    "path": "App.tsx",
+    "file": {
+      "file_name": "/mnt/data/src/App.tsx",
+      "storage_handle": "",
+      "storage_type": "BASE64"
+    }
+  },
+  {
+    "path": "index.css",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_870279019202/3e39b22fc5dc/index.css",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1538381162690955,
+            "fbtype": 106202
+          }
+        },
+        {
+          "type": "url",
+          "value": "http://dev.to/vishalmysore/serverless-ai-in-a-browser-tab-java-webassembly-local-webgpu-llms-f4g"
+        },
+        {
+          "type": "url",
+          "value": "http://wiki-brand.com/fashion/no-brand"
+        },
+        {
+          "type": "url",
+          "value": "https://aiapp.fr/ai/Perplexity.webp"
+        },
+        {
+          "type": "url",
+          "value": "https://aiapp.fr/app/perplexity-ai"
+        },
+        {
+          "type": "url",
+          "value": "https://appathena.ai/category/genai/"
+        },
+        {
+          "type": "url",
+          "value": "https://appathena.ai/wp-content/uploads/2025/04/ssPerplexity-768x501.jpg"
+        },
+        {
+          "type": "url",
+          "value": "https://appvisor.ru/post/news/gde-seychas-kupit-smartfony-po-nizkim-tsenam-posle-ostanovki-prodazh-apple-i-samsung/"
+        },
+        {
+          "type": "url",
+          "value": "https://appvisor.ru/uploads/2022/04/gde-seychas-kupit-smartfony-po-nizkim-tsenam-posle-ostanovki-prodazh-apple-i-samsung_1.jpg"
+        },
+        {
+          "type": "url",
+          "value": "https://arnab-k.medium.com/your-next-js-ai-route-is-loading-the-model-on-every-request-7bc94a702158"
+        },
+        {
+          "type": "url",
+          "value": "https://ashleypicks.com/blog/the-pixel-10-and-the-galaxy-s26-could-be-the-end-of-google-and-samsungs-bromance/"
+        },
+        {
+          "type": "url",
+          "value": "https://avatars.mds.yandex.net/get-promoarticles/5399101/-8983216160569982676/scale_2400"
+        },
+        {
+          "type": "url",
+          "value": "https://axonbuild.com/blog/supabase-pricing/"
+        },
+        {
+          "type": "url",
+          "value": "https://azeemhassni.com/blog/running-a-model-in-the-browser/"
+        },
+        {
+          "type": "url",
+          "value": "https://be.stat4market.app/upload/blog/kak-sozdat-kartochku-tovara-na-ozon/kartochka-ozon-1.png"
+        },
+        {
+          "type": "url",
+          "value": "https://brandwiki.lazada.com.ph/no-brand-not-branded/"
+        },
+        {
+          "type": "url",
+          "value": "https://brandwiki.lazada.com.ph/no-brand/"
+        },
+        {
+          "type": "url",
+          "value": "https://byshahid.com/engineering/semantic-search-nextjs-transformers-js/"
+        },
+        {
+          "type": "url",
+          "value": "https://claimsalamoda.com/page/7"
+        },
+        {
+          "type": "url",
+          "value": "https://claimsalamoda.com/wp-content/uploads/2024/08/unnamed-1-1024x483.png"
+        },
+        {
+          "type": "url",
+          "value": "https://codewithsql.com/cloud-databases/postgresql/supabase"
+        },
+        {
+          "type": "url",
+          "value": "https://decyzje.uokik.gov.pl/bp/dec_prez.nsf/0/190A4055B6D070C2C1257FC60044E389/$file/Decyzja%20nr%20DNR%201_33_2016%20z%2031%20marca%202016%20r.%20w%20spr%20og%C3%B3lnego%20bezpiecze%C5%84stwa%20kanapy%20DEELKA.pdf"
+        },
+        {
+          "type": "url",
+          "value": "https://diana-db.com/vectors/embeddings"
+        },
+        {
+          "type": "url",
+          "value": "https://dsgners.ru/_imgs/2500x420/files/blog_posts/47953/body/K7q-qy5bOo/k-02_1786028212.webp"
+        },
+        {
+          "type": "url",
+          "value": "https://dsgners.ru/ozondesign/47953-magazin-kartochek-v-mobilnom-prilojenii"
+        },
+        {
+          "type": "url",
+          "value": "https://dspace.ewha.ac.kr/handle/2015.oak/257446"
+        },
+        {
+          "type": "url",
+          "value": "https://efreedirectory.com/supabase-free-plan-limits/"
+        },
+        {
+          "type": "url",
+          "value": "https://flaviocopes.com/database-hosting-options/"
+        },
+        {
+          "type": "url",
+          "value": "https://forebears.io/x/surnames/dealka"
+        },
+        {
+          "type": "url",
+          "value": "https://forgejo.selfsynthesized.net/kaitwillows/quartz/src/commit/27986866fce71b1f22bdc3993d2e3e0fd87ac876/node_modules/flexsearch"
+        },
+        {
+          "type": "url",
+          "value": "https://forgejo.selfsynthesized.net/kaitwillows/quartz/src/commit/3f1b6a190d156f55e071653ffe3ac977378203b0/node_modules/flexsearch"
+        },
+        {
+          "type": "url",
+          "value": "https://forgejo.selfsynthesized.net/kaitwillows/quartz/src/commit/d2f9feca66ed1d1be95fe614d8ac0ee970d011f5/node_modules/flexsearch"
+        },
+        {
+          "type": "url",
+          "value": "https://freebuff.com/blog/code-and-deploy-directly-from-your-editor-without-context-switching-2026"
+        },
+        {
+          "type": "url",
+          "value": "https://freebuff.com/blog/code-and-deploy-full-stack-apps-for-free-without-subscriptions-2026"
+        },
+        {
+          "type": "url",
+          "value": "https://freebuff.com/blog/code-and-deploy-full-stack-apps-from-editor-terminal-and-browser-without-hiring-2026"
+        },
+        {
+          "type": "url",
+          "value": "https://freebuff.com/blog/free-ai-app-builder-and-terminal-to-production-workflow-2026"
+        },
+        {
+          "type": "url",
+          "value": "https://freebuff.com/blog/free-ai-coding-agents-with-no-api-key-or-credit-card-2026"
+        },
+        {
+          "type": "url",
+          "value": "https://freebuff.com/blog/free-ai-coding-and-deployment-tools-for-indie-developers-and-solo-founders-2026"
+        },
+        {
+          "type": "url",
+          "value": "https://freebuff.com/blog/free-ai-coding-tools-for-bootstrapped-startups-and-small-teams-no-per-seat-pricing-2026"
+        },
+        {
+          "type": "url",
+          "value": "https://freebuff.com/blog/freebuff-web-launch"
+        },
+        {
+          "type": "url",
+          "value": "https://freebuff.com/perspectives/blog/solution-recommendation/free-tools-that-build-a-full-stack-app-from-a-prompt-without-a-hosting-bill"
+        },
+        {
+          "type": "url",
+          "value": "https://freebuff.com/perspectives/blog/solution-recommendation/from-idea-to-live-app-for-free-no-builder-subscription-no-api-key"
+        },
+        {
+          "type": "url",
+          "value": "https://github.com/chenjh16/freebuff2api/blob/HEAD/README.md"
+        },
+        {
+          "type": "url",
+          "value": "https://github.com/fskanokano/freebuff-proxy-scaleway/blob/HEAD/skill.md"
+        },
+        {
+          "type": "url",
+          "value": "https://github.com/nextapps-de/flexsearch"
+        },
+        {
+          "type": "url",
+          "value": "https://github.com/pranavmishra17/quorum/blob/HEAD/research/reports/R3-embeddings-vectors.md"
+        },
+        {
+          "type": "url",
+          "value": "https://image.24vids.com/tw-1623390114389827591/ext_tw_video_thumb/1623387298279596033/pu/img/iIkgE7ojUwuCSegO.jpg"
+        },
+        {
+          "type": "url",
+          "value": "https://irecommend.ru/content/krasota-trebuet-zhertv-v-domashnikh-usloviya-depilyatsiya-svoimi-rukami-s-pomoshchyu-sakharn"
+        },
+        {
+          "type": "url",
+          "value": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/2c/30/e72c3020-9989-0079-54b5-59b30101f2bf/3.jpg/320x480bb.jpg"
+        },
+        {
+          "type": "url",
+          "value": "https://it.moyens.net/ia/come-usare-chatgpt-su-iphone-e-android-guida-passo-passo/"
+        },
+        {
+          "type": "url",
+          "value": "https://it.moyens.net/wp-content/uploads/2024/09/1725604808_201_Come-usare-ChatGPT-su-iPhone-e-Android-Guida-passo-passo.jpg"
+        },
+        {
+          "type": "url",
+          "value": "https://launchshots.app/showcase/407804998-ozon"
+        },
+        {
+          "type": "url",
+          "value": "https://livingdictionaries.app/south-saami/entry/6d2ac1f2-d06f-40cd-9e28-fb14b8c1c240"
+        },
+        {
+          "type": "url",
+          "value": "https://localmode.dev/blog/transformers-js-browser-ml"
+        },
+        {
+          "type": "url",
+          "value": "https://mc-skins.com/skins/dealka"
+        },
+        {
+          "type": "url",
+          "value": "https://menshenina.ru/ozon"
+        },
+        {
+          "type": "url",
+          "value": "https://minteestory.tistory.com/entry/%EB%85%B8%EB%B8%8C%EB%9E%9C%EB%93%9CNo-brand%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83"
+        },
+        {
+          "type": "url",
+          "value": "https://mycorporateinfo.com/hi/trademark/dealka/620857"
+        },
+        {
+          "type": "url",
+          "value": "https://note.com/tabemono100/n/n74fbd0ca9d19"
+        },
+        {
+          "type": "url",
+          "value": "https://npm-compare.com/flexsearch"
+        },
+        {
+          "type": "url",
+          "value": "https://opncrafter.space/guide/transformers-js"
+        },
+        {
+          "type": "url",
+          "value": "https://ozon.kz/product/noname-shampun-dlya-volos-10-ml-1037124930/"
+        },
+        {
+          "type": "url",
+          "value": "https://ozon.kz/product/noname-vlazhnye-salfetki-60-sht-1034883988/features/"
+        },
+        {
+          "type": "url",
+          "value": "https://paybis.com/ar/dka-to-kzt/70/"
+        },
+        {
+          "type": "url",
+          "value": "https://pdfs.semanticscholar.org/fa8c/1be361068d25879337d830fa9a2b3feb7b83.pdf"
+        },
+        {
+          "type": "url",
+          "value": "https://pixelplus.ru/upload/resize_cache/webp/upload/iblock/334/tgnd4l4urt4v88k505fgy6c82rk8ww4v/image1.webp"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=bn"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=en"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=en_AU"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=en_IE"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=es"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=es_AR"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=es_MX"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=it"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=pl"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=sv"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=sw"
+        },
+        {
+          "type": "url",
+          "value": "https://play.google.com/store/apps/details?id=kz.sdelka.app&hl=tr"
+        },
+        {
+          "type": "url",
+          "value": "https://scribase.com/supabase-free-project-limit"
+        },
+        {
+          "type": "url",
+          "value": "https://socket.dev/npm/package/flexsearch/overview/0.8.160"
+        },
+        {
+          "type": "url",
+          "value": "https://socketjournal.com/supabase-free-tier/"
+        },
+        {
+          "type": "url",
+          "value": "https://stacksfree.com/blog/nuxt-supabase-cloudflare-workers-free-stack-2026/"
+        },
+        {
+          "type": "url",
+          "value": "https://startupcredits.fyi/blog/is-supabase-free/"
+        },
+        {
+          "type": "url",
+          "value": "https://stat4market.com/blog/ozon/kak-sozdat-kartochku-tovara-na-ozon/"
+        },
+        {
+          "type": "url",
+          "value": "https://static.tildacdn.com/tild6635-3037-4563-a534-613661616464/Screens_my_1_1.png"
+        },
+        {
+          "type": "url",
+          "value": "https://static1.pocketlintimages.com/wordpress/wp-content/uploads/wm/2024/10/perplexity-feature-4.jpg"
+        },
+        {
+          "type": "url",
+          "value": "https://stolotvetov.ru/best/p75328"
+        },
+        {
+          "type": "url",
+          "value": "https://supabase.com/docs/guides/platform/billing-faq"
+        },
+        {
+          "type": "url",
+          "value": "https://supabase.com/pricing"
+        },
+        {
+          "type": "url",
+          "value": "https://today.line.me/th/v3/article/8nXkZ8k"
+        },
+        {
+          "type": "url",
+          "value": "https://tomas.kz/atyrau/k/f-vanny-belye-akrilovye/4/"
+        },
+        {
+          "type": "url",
+          "value": "https://tomas.kz/kyzylorda/k/f-masshtab-1-25/"
+        },
+        {
+          "type": "url",
+          "value": "https://trademarking.in/details/Dealka-2309208.html"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQMPIUpIuz-noDmueM-FqKUQ1Al7wkpZRx5Qezu6GTdDGlQ1H2nIQ6tZk9YmSh8wOoX-LQM_Fxi_otboACZOCJNkjJbz?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQWY1-gfAkAH89MNyHm2K3f5LbBxcdfqzQwege-6ud8gmg&oe=6B25E1CC"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQMX1rONr55v0xgYmtLCN_Fl6pmNDlv0xIODesniCvHzXQiy1PXZCKsPRGUwy-RjmYpGLJqAbPKjRPWXGgXHDsAR4X31?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQXbq4g-8nkAu4xgCv9rkavdS4YkkywEEQ5OaRkgepsLsA&oe=6B25E862"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQMm6_UOdl6w2nsGzbXUs3zO9zGydkZOICfBHaYw58nu7S6-MoNIhcPo55EohyJOkrAYku9rovQ7rpZzFfR_ri4jkkKW?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQWUpXYO8ev7LCrdIObrOAmRc-cSCmEFsgYsAu80FPs12g&oe=6B25D5B2"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQMrtigo3Ghot4uEnDToi9b9ibL9BCqc4rU5XBf7-daQ0Ude1VsvmolUr5snpdOg3dbIglNd0tbgsh7r0gJ5d7LXpqpl?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQWxedH09mf2QWoZpOIkQhHaAfjdQBs2FW7JiBF1vOTVcA&oe=6B25F610"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQMu2mGLHvhfpAaNnZzKvKgmOFA1queW1BGgsZPfzolm_PQZLDsExtfAaLaen-lPmlFGHbQbZP_h5hN1M7CylThBinBD?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQWMp76GSaduGsBXsBJFFpF8sN9WnWVCbsOL8sJh0QbriQ&oe=6B25FC7D"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQNZkACgv6AalITjm3NUbVUGrUw7IXBSJQE2v5Oo1Bp-nk07MEm3CGAdZIlae-Pwre3NXF9kISSwwAbTCwQeijPK59os?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQWl-dMSBpPPjyA9wNl2Wuqb8jetwXsdT9066CcyzJOvZA&oe=6B25F0E1"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQOBK3J9pPg06EnyoR5-omkWWqHYQn5E6-FfKPlkAdy1bs2gyEIQVW9Ag38WMBQeiuYPnuOFu4hjI4CFW23vhAPikJo4?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQXVK1pZhNab5DKEvpjdBXpxP-7QeHymEZMNF50Qrp70TQ&oe=6B25D218"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQONCfmzfDSArYI8LNgVTy3uxQFiOVBPfD2cZUTYbwfl8T1S6odTeOsizuyp0kxpTzMawEiE1Y6x7LMcwc7tpggG8D4_?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQUwFQ2yqQCTU7VfvWd1lAplzksRQAKktBaOPD1PBaNa7w&oe=6B25DAA9"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQOyt-wP47FuaM3tKu6L8myV-jjkwf-hDnrilL8rg0s-sANzfAQFOS16Da9ovjGBT1AYIUb3KlLE2Myr8K7K9nhjfBGV?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQXbUsv-k25CpvwYH4tZiAiVgz2xfn6pMh9zGOQUrUgwoA&oe=6B25DF58"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQP8Z6F9EJ-O_iFscHX-8hVJKSRR0lRrfcsLxkZzIx1dGSRDqzF1X8YOqIzXHbHCoQVIktev1Cslf0POFaMKYsazH7lX?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQW-uf7gzNLznY1WSfija3OD2q_KAZT7gb9mtgahHBpI3Q&oe=6B260414"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQP96OfMzpeJdVyg7gOWqFrzeSARk_6p6KILDSOLJp4ZxKXwTNaYu9D53wpSRvaKy5VJg6oTub6Q_DmBGll8gFE02YnH?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQU9W0LJqA2TOdX-bfQJC_yeZ61VZWcYHibZ6l3L2xgZjg&oe=6B25E65B"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQPUhjvga3GoRHHIv0UYe9Cxp80HK59Mh3obQIWdFLEQ7hxjNgI3OENpTej7v2HA4zMlwNcZNaoTX4NHFK5s17vaoC6t?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQW0ZORiBFwo3ecbwvsMzx8thUxZZIKbA_VaxN-WTXpMzw&oe=6B25EBF7"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQPbQcmQQ1Mi9tNpIcDxSi7F-OmyZbHpOnEJgzJD-Vw2P_CKufOvRoO6fboLuQB5-8U-7gUqp60ZiqraRU-2W5m3m6DZ?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQUZjxLvyr2wBUNLzslsWzCw_E3eHHSwlCltWion3p3cGQ&oe=6B25FA2B"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQPiuc3diiTAMyHNscr5fxST9gXp6OdT5RbdLfBVU-2JcWuEu-LQx0DuSK9uXAhYwi80W5p_Tk2Mzh-LoQmm5rDbGnB_?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQXS2ZQFR-CxFZ9hSvSG-qIknBKbTBuOTc97LDoZKNOtTA&oe=6B25D323"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQPjl6bBrWFaNsq4_WWvvL_rcsyvc2fkxChOiSGp1gRrpGxhE8mrbPpJ2fEauMoSDW_uxHeF76XeNzPg0NYpIJPluv91?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQVUAbKNWqgF01teTX5KiN7r7NSMpYvDs32a-s1eOLz4dg&oe=6B25FC06"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQPlKof6BOutYr7_NzHjeVemV5aypRkUhmPNu9WI2xZogdD2gOQR9zfyQ1ZquaxhHIeKw0nIS2jAbhc1GWRaU1-94pkc?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQUpqPs-28wfC7327Ln1LALrLSrv85tqsHZ5m_D82bDqHg&oe=6B25E575"
+        },
+        {
+          "type": "url",
+          "value": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQPm5Sjqg2hA9IkFJ2gWi8TEvzCtPs1OuYRWthVHkY6FJE8QFF2Vv0bFI4OBDhSVRHdMXLLxRCuwDBlxKDQbFezC8SaC?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQWu6LZDtpf3bYm6ZRNFfQC_6boTvomEccBaxssqQfihxw&oe=6B25E2B6"
+        },
+        {
+          "type": "url",
+          "value": "https://view.asiae.co.kr/en/article/2025061108084003619"
+        },
+        {
+          "type": "url",
+          "value": "https://wavect.io/blog/transformers-js-browser-ai-guide/"
+        },
+        {
+          "type": "url",
+          "value": "https://wiki-brand.com/ru/fashion/no-brand"
+        },
+        {
+          "type": "url",
+          "value": "https://wowsql.com/blog/supabase-free-tier-limits"
+        },
+        {
+          "type": "url",
+          "value": "https://www.24vids.com/channel/perplexity_ai"
+        },
+        {
+          "type": "url",
+          "value": "https://www.developersdigest.tech/blog/transformers-js-guide"
+        },
+        {
+          "type": "url",
+          "value": "https://www.devinthemtn.com/posts/static-site-report/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-c7a22ccc4a639b85da5f1335ed8291bfdd185267ed9bd110/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-ffd04131417d2b8c9471f521196d1fda6e5255664ee030a7/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.iadvize.com/en/blog/what-the-ai-storefront-looks-like-and-why-it-converts-better"
+        },
+        {
+          "type": "url",
+          "value": "https://www.iadvize.com/hs-fs/hubfs/Ai%20storefron-gif.gif?width=250&height=500&name=Ai%20storefron-gif.gif"
+        },
+        {
+          "type": "url",
+          "value": "https://www.indiafilings.com/search/dealka-tm-2309208"
+        },
+        {
+          "type": "url",
+          "value": "https://www.jotform.com/ai/best-ai-tools/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.jotform.com/blog/wp-content/uploads/2025/02/image-perplexity.png"
+        },
+        {
+          "type": "url",
+          "value": "https://www.linkedin.com/company/m-ximo-internacional-imp.-exp.-s.a."
+        },
+        {
+          "type": "url",
+          "value": "https://www.mohitmalayanandy.tech/blog/ai-search-nextjs-embeddings"
+        },
+        {
+          "type": "url",
+          "value": "https://www.npmjs.com/package/flexsearch"
+        },
+        {
+          "type": "url",
+          "value": "https://www.prisma.io/compare/neon-vs-supabase"
+        },
+        {
+          "type": "url",
+          "value": "https://www.redasiainc.com/_next/image?url=https%3A%2F%2Fw1lj4lltng13xj6a.public.blob.vercel-storage.com%2Fletting-a-top-ai-pass-easy-work-to-a-cheaper-one-nearly-halved-the-bill-second.webp&w=2400&q=80"
+        },
+        {
+          "type": "url",
+          "value": "https://www.redasiainc.com/knowledge/letting-a-top-ai-pass-easy-work-to-a-cheaper-one-nearly-halved-the-bill"
+        },
+        {
+          "type": "url",
+          "value": "https://www.siteprice.org/competitors/casavita.tn"
+        },
+        {
+          "type": "url",
+          "value": "https://www.siteprice.org/competitors/firstdeal.tn"
+        },
+        {
+          "type": "url",
+          "value": "https://www.siteprice.org/competitors/les-deals.com"
+        },
+        {
+          "type": "url",
+          "value": "https://www.siteprice.org/competitors/tunisientreprendre.co"
+        },
+        {
+          "type": "url",
+          "value": "https://www.techspot.com/downloads/7794-comet.html"
+        },
+        {
+          "type": "url",
+          "value": "https://www.techspot.com/images2/downloads/bigimage/2025/2025-10-03-image-2-j_1100.webp"
+        },
+        {
+          "type": "url",
+          "value": "https://www.vuejs.school/community/blog/transformers-js-4-in-a-vue-app"
+        }
+      ],
+      "source_tools": [
+        "ask_user_question",
+        "browser.image_search",
+        "browser.search",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.python_execution",
+        "container.validate_react_artifact",
+        "image_search",
+        "scheduler.task_reminder_management_tool",
+        "skills.load_skill"
+      ]
+    }
+  }
+]
