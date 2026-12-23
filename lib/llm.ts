@@ -88,6 +88,8 @@ export interface LlmResult {
 export interface CallLlmOptions {
   /** Timeout for one provider, in ms. Default: 8000. */
   timeoutMs?: number;
+  /** Optional external abort signal (used for an overall time limit). */
+  signal?: AbortSignal;
   maxTokens?: number;
   temperature?: number;
   env?: Record<string, string | undefined>;
@@ -168,11 +170,16 @@ export async function callLlm(messages: LlmMessage[], options: CallLlmOptions = 
     throw new LlmError("No LLM provider is configured", attempts);
   }
 
+  const outerSignal = options.signal;
+
   for (const provider of providers) {
+    if (outerSignal?.aborted) break;
     const key = env[provider.envKey]!.trim();
     const model = modelFor(provider, env);
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), timeoutMs);
+    const onOuterAbort = (): void => controller.abort();
+    outerSignal?.addEventListener("abort", onOuterAbort, { once: true });
 
     const fail = (reason: string): void => {
       const safe = shortText(scrubSecrets(reason, secrets));
@@ -229,6 +236,10 @@ export async function callLlm(messages: LlmMessage[], options: CallLlmOptions = 
       attempts.push({ provider: provider.id, ok: true });
       return { text, provider: provider.id, model, attempts };
     } catch (error) {
+      if (outerSignal?.aborted) {
+        fail("total time limit reached");
+        break;
+      }
       if (controller.signal.aborted) {
         fail(`timeout after ${timeoutMs} ms`);
       } else {
@@ -236,8 +247,12 @@ export async function callLlm(messages: LlmMessage[], options: CallLlmOptions = 
       }
     } finally {
       clearTimeout(timer);
+      outerSignal?.removeEventListener("abort", onOuterAbort);
     }
   }
 
+  if (attempts.length === 0 && outerSignal?.aborted) {
+    throw new LlmError("LLM request aborted", attempts);
+  }
   throw new LlmError("All LLM providers failed", attempts);
 }

@@ -143,9 +143,27 @@ export interface SearchResult {
 }
 
 /**
- * Stage 2 search without AI:
- * parse query -> MiniSearch relevance cut -> hard filter (must_have, budget +10%)
+ * Runs the search with an already parsed query (from AI #1 or from the rule
+ * parser): MiniSearch relevance cut -> hard filter (must_have, budget +10%)
  * -> dedupe -> ranking.
+ */
+export function searchParsed(
+  feed: Product[],
+  parsed: ParsedQuery,
+  options: { fallbackSort?: boolean } = {},
+): Product[] {
+  const candidates = relevantCandidates(feed, parsed.keywords);
+  const filtered = candidates.filter(
+    (product) =>
+      matchesConstraints(product, parsed.constraints) && withinBudget(product, parsed.maxPriceKzt),
+  );
+  const unique = dedupeProducts(filtered);
+  return options.fallbackSort ? sortByPriceThenRating(unique) : rankProducts(unique);
+}
+
+/**
+ * Stage 2 search without AI:
+ * parse query -> searchParsed.
  */
 export function searchProducts(
   feed: Product[],
@@ -153,12 +171,5 @@ export function searchProducts(
   options: { currency?: "KZT" | "RUB"; fallbackSort?: boolean } = {},
 ): SearchResult {
   const parsed = parseQuery(rawQuery, options.currency ?? "KZT");
-  const candidates = relevantCandidates(feed, parsed.keywords);
-  const filtered = candidates.filter(
-    (product) =>
-      matchesConstraints(product, parsed.constraints) && withinBudget(product, parsed.maxPriceKzt),
-  );
-  const unique = dedupeProducts(filtered);
-  const ranked = options.fallbackSort ? sortByPriceThenRating(unique) : rankProducts(unique);
-  return { parsed, products: ranked };
+  return { parsed, products: searchParsed(feed, parsed, { fallbackSort: options.fallbackSort }) };
 }

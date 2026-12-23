@@ -178,9 +178,18 @@ export function aiQueryToParsed(
   return parsed;
 }
 
+/** Total time for AI #1 across all providers, in ms (task 3.4: search must not hang). */
+export const AI1_TOTAL_TIMEOUT_MS = 5500;
+/** Time for one provider, in ms. Lets a second provider start inside the total limit. */
+export const AI1_PROVIDER_TIMEOUT_MS = 3000;
+
 export interface Ai1CallOptions extends CallLlmOptions {
   /** Currency from the UI switcher: used when the query has no currency. */
   defaultCurrency?: Currency;
+  /** Total time for all providers together, in ms. Default: 5500. */
+  totalTimeoutMs?: number;
+  /** Time for one provider, in ms. Default: 3000. */
+  providerTimeoutMs?: number;
 }
 
 export interface Ai1CallResult {
@@ -191,11 +200,11 @@ export interface Ai1CallResult {
 
 /** Calls the LLM router and returns the validated AI #1 answer. Throws on any problem. */
 export async function callAi1(rawQuery: string, options: Ai1CallOptions = {}): Promise<Ai1CallResult> {
-  const { defaultCurrency: _defaultCurrency, ...llmOptions } = options;
+  const { defaultCurrency: _defaultCurrency, totalTimeoutMs: _totalTimeoutMs, providerTimeoutMs, ...llmOptions } = options;
   const logger = llmOptions.logger ?? ((line: string) => console.warn(line));
   const result = await callLlm(buildAi1Messages(rawQuery), {
     ...llmOptions,
-    timeoutMs: llmOptions.timeoutMs ?? 8000,
+    timeoutMs: providerTimeoutMs ?? llmOptions.timeoutMs ?? AI1_PROVIDER_TIMEOUT_MS,
     maxTokens: llmOptions.maxTokens ?? 250,
     temperature: llmOptions.temperature ?? 0,
   });
@@ -222,9 +231,10 @@ export interface Ai1ParseResult {
 }
 
 /**
- * Parses the query with AI #1. If the LLM is not configured, fails or gives
- * an invalid answer, the rule-based parser from stage 2 is used instead.
- * Never throws.
+ * Parses the query with AI #1. If the LLM is not configured, fails, gives an
+ * invalid answer or exceeds the total time limit, the rule-based parser from
+ * stage 2 is used instead. Never throws and never waits longer than
+ * `totalTimeoutMs`.
  */
 export async function parseQueryWithAi(
   rawQuery: string,
@@ -232,8 +242,16 @@ export async function parseQueryWithAi(
   options: Ai1CallOptions = {},
 ): Promise<Ai1ParseResult> {
   const logger = options.logger ?? ((line: string) => console.warn(line));
+  const totalTimeoutMs = options.totalTimeoutMs ?? AI1_TOTAL_TIMEOUT_MS;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), totalTimeoutMs);
+
   try {
-    const { query, provider } = await callAi1(rawQuery, { ...options, defaultCurrency });
+    const { query, provider } = await callAi1(rawQuery, {
+      ...options,
+      defaultCurrency,
+      signal: controller.signal,
+    });
     return { parsed: aiQueryToParsed(rawQuery, query, defaultCurrency), source: "ai", provider };
   } catch (error) {
     const safe = scrubSecrets(error instanceof Error ? error.message : String(error), []);
@@ -243,5 +261,7 @@ export async function parseQueryWithAi(
       // logging must never break the fallback
     }
     return { parsed: parseQuery(rawQuery, defaultCurrency), source: "fallback", error: safe };
+  } finally {
+    clearTimeout(timer);
   }
 }

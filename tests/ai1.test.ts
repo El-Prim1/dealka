@@ -13,7 +13,7 @@ import {
 } from "../lib/ai1";
 import { LlmError } from "../lib/llm";
 import { constraintsFromLabels, parseQuery } from "../lib/query";
-import { matchesConstraints, withinBudget } from "../lib/search";
+import { matchesConstraints, searchParsed, searchProducts, withinBudget } from "../lib/search";
 import type { Product } from "../lib/types";
 
 const feedResult = validateFeed(rawFeed);
@@ -294,4 +294,61 @@ test("3.2: router failure or invalid JSON falls back to the stage 2 parser", asy
     }),
     LlmError,
   );
+});
+
+test("3.4: total time limit aborts hanging providers and falls back quickly", async () => {
+  const logs: string[] = [];
+  let aborted = 0;
+  const hangingFetch: typeof fetch = (_input, init) =>
+    new Promise<Response>((_resolve, reject) => {
+      init?.signal?.addEventListener("abort", () => {
+        aborted += 1;
+        reject(new Error("aborted"));
+      });
+    });
+  const query = "тихий увлажнитель для спальни, долив сверху, до 25 000 ₸";
+  const started = Date.now();
+
+  const result = await parseQueryWithAi(query, "KZT", {
+    env: { GROQ_API_KEY: GROQ_ENV.GROQ_API_KEY, CEREBRAS_API_KEY: "csk-cerebrasSecretKey123456" },
+    fetchImpl: hangingFetch,
+    providerTimeoutMs: 5000,
+    totalTimeoutMs: 40,
+    logger: (line) => logs.push(line),
+  });
+
+  assert.ok(Date.now() - started < 1500, "fallback must not wait for provider timeouts");
+  assert.equal(aborted, 1);
+  assert.equal(result.source, "fallback");
+  assert.deepEqual(result.parsed, parseQuery(query, "KZT"));
+  assert.ok(logs.some((line) => line.includes("[llm] groq failed: total time limit reached")));
+  assert.ok(logs.some((line) => line.includes("[ai1] fallback to rule parser")));
+});
+
+test("3.4: AI parsed query runs through searchParsed and gives the same products as rules", async () => {
+  const query = "камера для велосипедной шины 29, автомобильный ниппель до 700 ₸";
+  const fetchImpl: typeof fetch = async () =>
+    okResponse(
+      JSON.stringify({
+        keywords: ["камера", "велосипедной", "шины"],
+        must_have: ["размер 29", "автомобильный ниппель"],
+        max_price: 700,
+        currency: "KZT",
+      }),
+    );
+
+  const ai = await parseQueryWithAi(query, "KZT", {
+    env: GROQ_ENV,
+    fetchImpl,
+    logger: () => {},
+    providerTimeoutMs: 1000,
+    totalTimeoutMs: 2000,
+  });
+  assert.equal(ai.source, "ai");
+
+  const aiIds = searchParsed(feed, ai.parsed).map((p) => p.id);
+  const ruleIds = searchProducts(feed, query).products.map((p) => p.id);
+  assert.ok(aiIds.length > 0);
+  assert.deepEqual(aiIds, ruleIds);
+  assert.ok(!aiIds.includes("tube-29-auto-ozon-790"));
 });
