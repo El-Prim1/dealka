@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { filterWithAi2 } from "@/lib/ai2";
 import { logAiError, type AiErrorLogEntry } from "@/lib/aiErrorLog";
-import { parseQueryWithAi, type Ai1ParseResult } from "@/lib/ai1";
+import type { Ai1ParseResult } from "@/lib/ai1";
 import { parseQueryWithCache } from "@/lib/cache";
 import { loadFeed } from "@/lib/feed";
 import { parseQuery } from "@/lib/query";
@@ -27,20 +28,28 @@ export async function GET(request: NextRequest) {
   const ip = clientIpFromHeaders(request.headers);
   const rate = ip && query.trim() ? await checkRateLimit(ip) : null;
   const rateLimited = rate?.enabled === true && !rate.allowed;
+  const useAi = query.trim().length > 0 && !rateLimited;
 
   const pendingLogs: Promise<void>[] = [];
-  const parsedResult: Ai1ParseResult = query.trim()
-    ? rateLimited
-      ? { parsed: parseQuery(query, currency), source: "fallback" }
-      : await parseQueryWithCache(query, currency, lang, {
-          logError: (entry: AiErrorLogEntry) => {
-            pendingLogs.push(logAiError(entry));
-          },
-        })
-    : { parsed: parseQuery(query, currency), source: "fallback" };
-  if (pendingLogs.length > 0) await Promise.all(pendingLogs);
+  const logError = (entry: AiErrorLogEntry): void => {
+    pendingLogs.push(logAiError(entry));
+  };
 
-  const products = searchParsed(loadFeed(), parsedResult.parsed);
+  const parsedResult: Ai1ParseResult = useAi
+    ? await parseQueryWithCache(query, currency, lang, { logError })
+    : { parsed: parseQuery(query, currency), source: "fallback" };
+
+  let products = searchParsed(loadFeed(), parsedResult.parsed);
+
+  // AI #2 only removes junk out of up to 36 candidates (task 3.3). It never
+  // sorts: the products keep the stage 2 order. On failure the stage 2
+  // result stays unchanged.
+  if (useAi && products.length > 1) {
+    const filtered = await filterWithAi2(query, parsedResult.parsed, products, { logError });
+    products = filtered.products;
+  }
+
+  if (pendingLogs.length > 0) await Promise.all(pendingLogs);
 
   await logSearch({ query, parsed: parsedResult.parsed, lang, resultsCount: products.length });
 
