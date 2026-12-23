@@ -55,6 +55,14 @@ export function normalizeText(text: string): string {
     .trim();
 }
 
+/** Splits text into unique search keywords: no stopwords, no one-letter words, no bare numbers. */
+export function tokenizeKeywords(text: string): string[] {
+  const words = normalizeText(text)
+    .split(/[^a-zа-я0-9]+/)
+    .filter((word) => word.length >= 2 && !STOPWORDS.has(word) && !/^\d+$/.test(word));
+  return Array.from(new Set(words));
+}
+
 interface Rule {
   id: string;
   label: string;
@@ -127,6 +135,74 @@ const PRICE_AFTER_UP_TO_RE = /(?<![а-яa-z])(?:до|не\s+дороже|бюд�
 const PRICE_BARE_RE = /(?<![\d.,])(\d{1,3}(?: \d{3})+|\d{3,})(?![\d.,])/;
 const SIZE_RE =
   /(?:размер[а-я]*|шины|шина|колеса|колесо|колес|диаметр[а-я]*)\s+(\d{2}(?:[.,]\d)?)|(\d{2})\s*(?:дюйм[а-я]*|"|″|'')/;
+const BARE_SIZE_RE = /^(\d{2}(?:[.,]\d)?)$/;
+
+/** Currency explicitly named in the query text, if any. */
+export function detectQueryCurrency(rawQuery: string): Currency | undefined {
+  return detectCurrency(normalizeText(rawQuery ?? ""));
+}
+
+function escapeRegExp(text: string): string {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+/** Coarse stem for an unknown must_have word: Russian endings vary by case. */
+function stemWord(word: string): string {
+  return word.length >= 5 ? word.slice(0, word.length - 2) : word;
+}
+
+function sizeConstraint(size: string): QueryConstraint {
+  return {
+    id: `size-${size}`,
+    label: `размер ${size}`,
+    patterns: [`(^|[^0-9])${size.replace(".", "[.,]")}([^0-9]|$)`],
+  };
+}
+
+/**
+ * Builds must_have constraints from AI #1 labels. Known rules from parseQuery
+ * are reused; other labels match all significant words (any word order).
+ */
+export function constraintsFromLabels(labels: string[]): QueryConstraint[] {
+  const result: QueryConstraint[] = [];
+  const seen = new Set<string>();
+  const add = (constraint: QueryConstraint | null): void => {
+    if (!constraint || seen.has(constraint.id)) return;
+    seen.add(constraint.id);
+    result.push(constraint);
+  };
+
+  for (const rawLabel of labels) {
+    if (typeof rawLabel !== "string") continue;
+    const label = normalizeText(rawLabel);
+    if (!label) continue;
+
+    let matchedRule = false;
+    for (const rule of RULES) {
+      if (rule.detect.test(label)) {
+        matchedRule = true;
+        add({ id: rule.id, label: rule.label, patterns: rule.need });
+      }
+    }
+    if (matchedRule) continue;
+
+    const sizeMatch = label.match(SIZE_RE) ?? label.match(BARE_SIZE_RE);
+    if (sizeMatch) {
+      add(sizeConstraint((sizeMatch[1] ?? sizeMatch[2]).replace(",", ".")));
+      continue;
+    }
+
+    const words = label
+      .split(/[^a-zа-я0-9]+/)
+      .filter((word) => word.length >= 3 && !STOPWORDS.has(word));
+    if (words.length === 0) continue;
+    const stems = Array.from(new Set(words.map(stemWord)));
+    const pattern = stems.map((stem) => `(?=[\\s\\S]*${escapeRegExp(stem)})`).join("");
+    add({ id: `must-${stems.join("-")}`, label, patterns: [pattern] });
+  }
+
+  return result;
+}
 
 function parseAmount(digits: string): number {
   return Number(digits.replace(/\s/g, ""));
@@ -198,16 +274,10 @@ export function parseQuery(rawQuery: string, defaultCurrency: Currency = "KZT"):
   if (sizeMatch) {
     const size = (sizeMatch[1] ?? sizeMatch[2]).replace(",", ".");
     working = removeFirst(working, sizeMatch);
-    constraints.push({
-      id: `size-${size}`,
-      label: `размер ${size}`,
-      patterns: [`(^|[^0-9])${size.replace(".", "[.,]")}([^0-9]|$)`],
-    });
+    constraints.push(sizeConstraint(size));
   }
 
-  const keywords = working
-    .split(/[^a-zа-я0-9]+/)
-    .filter((word) => word.length >= 2 && !STOPWORDS.has(word) && !/^\d+$/.test(word));
+  const keywords = tokenizeKeywords(working);
 
   const parsed: ParsedQuery = {
     raw,
