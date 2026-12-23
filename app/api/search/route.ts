@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { logAiError, type AiErrorLogEntry } from "@/lib/aiErrorLog";
 import { parseQueryWithAi, type Ai1ParseResult } from "@/lib/ai1";
+import { parseQueryWithCache } from "@/lib/cache";
 import { loadFeed } from "@/lib/feed";
 import { parseQuery } from "@/lib/query";
 import { searchParsed } from "@/lib/search";
@@ -17,11 +18,12 @@ export async function GET(request: NextRequest) {
 
   // AI #1 parses the query; on any failure it falls back to stage 2 rules
   // within the total time limit (task 3.4). An empty query skips AI.
+  // Repeated queries use the Upstash cache instead of the LLM (task 3.6).
   // AI service errors (which provider failed and why) are logged to
   // Supabase or data/ai_error_logs.jsonl without secrets (task 3.7).
   const pendingLogs: Promise<void>[] = [];
   const parsedResult: Ai1ParseResult = query.trim()
-    ? await parseQueryWithAi(query, currency, {
+    ? await parseQueryWithCache(query, currency, lang, {
         logError: (entry: AiErrorLogEntry) => {
           pendingLogs.push(logAiError(entry));
         },

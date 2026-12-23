@@ -257,6 +257,10 @@ export interface Ai1ParseResult {
   source: "ai" | "fallback";
   provider?: string;
   error?: string;
+  /** Validated AI answer when source is "ai" (used by the cache, task 3.6). */
+  query?: AiQuery;
+  /** True when the answer came from the cache, not from the LLM. */
+  cached?: boolean;
 }
 
 /**
@@ -281,7 +285,7 @@ export async function parseQueryWithAi(
       defaultCurrency,
       signal: controller.signal,
     });
-    return { parsed: aiQueryToParsed(rawQuery, query, defaultCurrency), source: "ai", provider };
+    return { parsed: aiQueryToParsed(rawQuery, query, defaultCurrency), source: "ai", provider, query };
   } catch (error) {
     const safe = scrubSecrets(error instanceof Error ? error.message : String(error), []);
     try {
