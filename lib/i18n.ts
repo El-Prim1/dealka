@@ -33,6 +33,7 @@ interface Translations {
   backHome: string;
   noResults: string;
   noResultsHint: string;
+  rateLimitWarning: string;
 }
 
 export const T: Record<Lang, Translations> = {
@@ -74,6 +75,7 @@ export const T: Record<Lang, Translations> = {
     backHome: "На главную",
     noResults: "По этому запросу ничего не нашлось",
     noResultsHint: "Попробуй изменить запрос или бюджет.",
+    rateLimitWarning: "Лимит запросов с AI на этот час исчерпан. Ищем по простым правилам — результат может быть чуть менее точным.",
   },
   EN: {
     results: "Results",
@@ -113,5 +115,6 @@ export const T: Record<Lang, Translations> = {
     backHome: "Go home",
     noResults: "Nothing found for this query",
     noResultsHint: "Try changing the query or the budget.",
+    rateLimitWarning: "The AI request limit for this hour is reached. Searching with simple rules — results may be a bit less exact.",
   },
 };
