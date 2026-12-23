@@ -30,3 +30,4 @@ yarn-error.log*
 
 # local search logs (used when Supabase env vars are not set)
 data/search_logs.jsonl
+data/ai_error_logs.jsonl

@@ -37,6 +37,20 @@ create table if not exists search_logs (
 
 create index if not exists search_logs_created_at_idx on search_logs (created_at desc);
 
--- Only the server (service role key) reads and writes these tables in stage 2.
+-- Stage 3.7: AI service errors without secrets (provider, event, reason).
+create table if not exists ai_error_logs (
+  id bigint generated always as identity primary key,
+  stage text not null,
+  event text not null,
+  provider text,
+  reason text not null,
+  query text,
+  created_at timestamptz not null default now()
+);
+
+create index if not exists ai_error_logs_created_at_idx on ai_error_logs (created_at desc);
+
+-- Only the server (service role key) reads and writes these tables.
 alter table products enable row level security;
 alter table search_logs enable row level security;
+alter table ai_error_logs enable row level security;

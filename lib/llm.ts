@@ -96,6 +96,8 @@ export interface CallLlmOptions {
   fetchImpl?: typeof fetch;
   /** Error logger. Default: console.warn. Must never get secrets. */
   logger?: (line: string) => void;
+  /** Called for every failed provider with a short safe reason (task 3.7). */
+  onProviderError?: (info: { provider: string; error: string }) => void;
 }
 
 /** Raised when every configured provider failed (or none is configured). */
@@ -188,6 +190,11 @@ export async function callLlm(messages: LlmMessage[], options: CallLlmOptions = 
         logger(`[llm] ${provider.id} failed: ${safe}`);
       } catch {
         // logging must never break the fallback chain
+      }
+      try {
+        options.onProviderError?.({ provider: provider.id, error: safe });
+      } catch {
+        // error logging must never break the fallback chain
       }
     };
 

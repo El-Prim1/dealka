@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { logAiError, type AiErrorLogEntry } from "@/lib/aiErrorLog";
 import { parseQueryWithAi, type Ai1ParseResult } from "@/lib/ai1";
 import { loadFeed } from "@/lib/feed";
 import { parseQuery } from "@/lib/query";
@@ -16,9 +17,17 @@ export async function GET(request: NextRequest) {
 
   // AI #1 parses the query; on any failure it falls back to stage 2 rules
   // within the total time limit (task 3.4). An empty query skips AI.
+  // AI service errors (which provider failed and why) are logged to
+  // Supabase or data/ai_error_logs.jsonl without secrets (task 3.7).
+  const pendingLogs: Promise<void>[] = [];
   const parsedResult: Ai1ParseResult = query.trim()
-    ? await parseQueryWithAi(query, currency)
+    ? await parseQueryWithAi(query, currency, {
+        logError: (entry: AiErrorLogEntry) => {
+          pendingLogs.push(logAiError(entry));
+        },
+      })
     : { parsed: parseQuery(query, currency), source: "fallback" };
+  if (pendingLogs.length > 0) await Promise.all(pendingLogs);
 
   const products = searchParsed(loadFeed(), parsedResult.parsed);
 

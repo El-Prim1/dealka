@@ -18,6 +18,7 @@ import {
   tokenizeKeywords,
   type ParsedQuery,
 } from "./query";
+import type { AiErrorLogEntry } from "./aiErrorLog";
 import type { Currency } from "./types";
 
 /** JSON Schema of the AI #1 answer (for docs and validation tests). */
@@ -190,6 +191,8 @@ export interface Ai1CallOptions extends CallLlmOptions {
   totalTimeoutMs?: number;
   /** Time for one provider, in ms. Default: 3000. */
   providerTimeoutMs?: number;
+  /** Receives AI error records (task 3.7). No persistent log by default. */
+  logError?: (entry: AiErrorLogEntry) => void;
 }
 
 export interface Ai1CallResult {
@@ -200,13 +203,28 @@ export interface Ai1CallResult {
 
 /** Calls the LLM router and returns the validated AI #1 answer. Throws on any problem. */
 export async function callAi1(rawQuery: string, options: Ai1CallOptions = {}): Promise<Ai1CallResult> {
-  const { defaultCurrency: _defaultCurrency, totalTimeoutMs: _totalTimeoutMs, providerTimeoutMs, ...llmOptions } = options;
+  const {
+    defaultCurrency: _defaultCurrency,
+    totalTimeoutMs: _totalTimeoutMs,
+    providerTimeoutMs,
+    logError,
+    ...llmOptions
+  } = options;
   const logger = llmOptions.logger ?? ((line: string) => console.warn(line));
   const result = await callLlm(buildAi1Messages(rawQuery), {
     ...llmOptions,
     timeoutMs: providerTimeoutMs ?? llmOptions.timeoutMs ?? AI1_PROVIDER_TIMEOUT_MS,
     maxTokens: llmOptions.maxTokens ?? 250,
     temperature: llmOptions.temperature ?? 0,
+    onProviderError: logError
+      ? ({ provider, error }) => {
+          try {
+            logError({ stage: "ai1", event: "provider_failed", provider, reason: error, query: rawQuery });
+          } catch {
+            // error logging must never break the fallback
+          }
+        }
+      : undefined,
   });
 
   const validation = parseAiQueryJson(result.text);
@@ -216,6 +234,17 @@ export async function callAi1(rawQuery: string, options: Ai1CallOptions = {}): P
       logger(line);
     } catch {
       // logging must never break the fallback
+    }
+    try {
+      logError?.({
+        stage: "ai1",
+        event: "invalid_answer",
+        provider: result.provider,
+        reason: validation.error,
+        query: rawQuery,
+      });
+    } catch {
+      // error logging must never break the fallback
     }
     throw new AiQueryError(validation.error);
   }
@@ -259,6 +288,11 @@ export async function parseQueryWithAi(
       logger(`[ai1] fallback to rule parser: ${safe}`);
     } catch {
       // logging must never break the fallback
+    }
+    try {
+      options.logError?.({ stage: "ai1", event: "fallback", provider: null, reason: safe, query: rawQuery });
+    } catch {
+      // error logging must never break the fallback
     }
     return { parsed: parseQuery(rawQuery, defaultCurrency), source: "fallback", error: safe };
   } finally {
